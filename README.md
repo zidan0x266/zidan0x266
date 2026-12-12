@@ -25,7 +25,7 @@ Monte Carlo, reverse mapping and, more recently, machine learning.
 | [**JuhePoly**](https://github.com/zidan0x266/JuhePoly) | Polymerization from kinetic and lattice Monte Carlo to reactive coarse-grained MD (C++, LAMMPS fix) |
 | [**BondFlux**](https://github.com/zidan0x266/BondFlux) | Dynamic bonds for LAMMPS: bond exchange, swaps and reversible bonds in polymer networks (C++) |
 | [**polynetopo**](https://github.com/zidan0x266/polynetopo) | Topology, shortest-path and betweenness analysis of crosslinked polymer networks (Python) |
-| [**Ganesan-Group**](https://github.com/zidan0x266/Ganesan-Group) | Ion-transport analysis for polyelectrolytes built on MDAnalysis (Python) |
+| [**lammps-user-backmapping**](https://github.com/jkrajniak/lammps-user-backmapping) | Adaptive-resolution backmapping from coarse-grained to atomistic resolution in LAMMPS, with Jakub Krajniak ([*Comput. Phys. Commun.* 2026](https://doi.org/10.1016/j.cpc.2026.110569)) |
 | [**latex2word**](https://github.com/zidan0x266/latex2word) | Claude Code skill that turns a LaTeX manuscript into a submission-ready Word file |
 
 Co-developed: [ChemLab](https://github.com/cgchemlab/chemlab) (reactive MD) ·
